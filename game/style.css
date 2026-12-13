@@ -1,0 +1,48 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b1c26;font-family:Georgia,'Times New Roman',serif;color:#f4ead2;overflow:hidden}
+#stage{position:relative;width:1280px;height:720px;margin:0 auto}
+#lake{position:absolute;inset:0;width:1280px;height:720px}
+.hidden{display:none!important}
+#hud{position:absolute;top:0;left:0;right:0;display:flex;gap:10px;align-items:center;padding:14px 18px;pointer-events:none}
+.brand{font-size:30px;letter-spacing:5px;font-weight:bold;color:#ffe9b0;text-shadow:0 2px 10px rgba(0,0,0,.65)}
+.hud-pill{background:rgba(8,32,44,.78);border:1px solid rgba(255,233,176,.45);border-radius:999px;padding:7px 14px;font-size:16px}
+.hud-pill.gold{color:#ffd76a;font-weight:bold}
+#hud-quest{margin-left:auto;color:#bfe8d8}
+#controls{position:absolute;left:0;right:0;bottom:0;display:flex;gap:9px;align-items:center;padding:13px 16px;background:linear-gradient(transparent,rgba(4,20,30,.88) 38%)}
+button{font-family:inherit;font-size:16px;cursor:pointer;color:#f4ead2;background:rgba(10,44,60,.92);border:1px solid rgba(255,233,176,.55);border-radius:10px;padding:10px 15px}
+button:hover{background:rgba(22,74,96,.95)}
+button.primary{background:#b96a1e;border-color:#ffd76a;font-weight:bold;font-size:18px}
+button.active{background:#1d6b52;border-color:#8fe3c0}
+#hint{font-size:15px;font-style:italic;color:#d8ecd9;margin-left:6px}
+.meter-track{position:relative;height:18px;background:rgba(0,0,0,.55);border:1px solid rgba(255,233,176,.6);border-radius:9px;overflow:hidden;flex:1}
+#cast-meter{position:absolute;left:340px;right:340px;bottom:118px;background:rgba(8,32,44,.85);border-radius:14px;padding:12px 16px}
+.meter-label{text-align:center;letter-spacing:2px;font-size:14px;margin-bottom:8px;color:#ffe9b0}
+#cast-fill{height:100%;width:0;background:linear-gradient(90deg,#3fa7c4,#ffd76a,#e4572e)}
+.meter-gold{position:absolute;top:0;bottom:0;left:72%;width:14%;background:rgba(255,215,106,.35);border-left:2px solid #ffd76a;border-right:2px solid #ffd76a}
+#fight{position:absolute;left:270px;right:270px;bottom:92px;background:rgba(8,28,40,.88);border:1px solid rgba(255,215,106,.65);border-radius:16px;padding:13px 18px}
+#fight-name{font-size:23px;font-weight:bold;color:#ffe9b0;text-align:center;margin-bottom:9px}
+.fight-row{display:flex;gap:12px;align-items:center;margin:7px 0;font-size:13px;letter-spacing:1px}
+.fight-row span:first-child{width:118px;text-align:right}
+.fight-row span:last-child{width:110px;color:#bfe8d8}
+#tension-fill{height:100%;width:35%;background:linear-gradient(90deg,#57c98a,#ffd76a,#e4572e)}
+.tension-safe{position:absolute;top:0;bottom:0;left:38%;width:34%;background:rgba(87,201,138,.30);border-left:2px solid #57c98a;border-right:2px solid #57c98a}
+#stamina-fill{height:100%;width:80%;background:linear-gradient(90deg,#e4572e,#ffd76a)}
+.fight-hint{text-align:center;font-size:14px;font-style:italic;color:#d8ecd9;margin-top:8px}
+#toast{position:absolute;top:92px;left:50%;transform:translateX(-50%);background:rgba(8,32,44,.9);border:1px solid #ffd76a;border-radius:999px;padding:10px 24px;font-size:20px;color:#ffe9b0;white-space:nowrap}
+.panel{position:absolute;top:50%;left:50%;transform:translate(-50%,-52%);width:480px;background:linear-gradient(165deg,#fdf6dd,#ecd9a8);color:#243b2e;border:3px solid #8a6420;border-radius:18px;padding:22px 26px;box-shadow:0 24px 60px rgba(0,0,0,.55);text-align:center;z-index:5}
+.panel.wide{width:680px;text-align:left}
+.panel-kicker{letter-spacing:3px;font-size:13px;color:#8a6420;font-weight:bold;text-align:center}
+.panel h2{font-size:34px;margin:4px 0}
+.panel .note{font-style:italic;color:#5b6b4a;margin:8px 0}
+#catch-art{width:360px;height:170px}
+#catch-meta{font-size:19px;font-weight:bold}
+.panel-actions{display:flex;gap:10px;justify-content:center;margin-top:16px}
+.panel-actions button{background:#1d6b52;color:#fff;border-color:#14503c}
+.panel-actions button.ghost{background:transparent;color:#1d6b52}
+.log-row,.shop-row{display:flex;gap:12px;align-items:center;padding:9px 6px;border-bottom:1px dashed #b39b5e;font-size:17px}
+.log-row .grow,.shop-row .grow{flex:1}
+.log-row small,.shop-row small{display:block;color:#6b5a33;font-size:13px}
+#log-total{font-size:20px;font-weight:bold;text-align:right;padding-top:12px}
+.shop-row button{background:#b96a1e;color:#fff;border-color:#8a4d12}
+.shop-row button:disabled{opacity:.45;cursor:default}
+#day-rows{font-size:18px;line-height:1.75;text-align:left;margin-top:12px}

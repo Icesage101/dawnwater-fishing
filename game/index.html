@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawnwater — a day on the lake</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="lake" width="1280" height="720"></canvas>
+
+  <header id="hud">
+    <div class="brand">DAWNWATER</div>
+    <div class="hud-pill" id="hud-clock">Dawn · 06:10</div>
+    <div class="hud-pill" id="hud-spot">Reed Shelf</div>
+    <div class="hud-pill gold" id="hud-coins">◉ 40</div>
+    <div class="hud-pill" id="hud-catch">🐟 Caught 0 · 0.0 kg</div>
+    <div class="hud-pill" id="hud-quest">Quest: land 3 fish</div>
+  </header>
+
+  <section id="cast-meter" class="hidden">
+    <div class="meter-label">CAST POWER — release in the gold</div>
+    <div class="meter-track"><div id="cast-fill"></div><div class="meter-gold"></div></div>
+  </section>
+
+  <section id="fight" class="hidden">
+    <div id="fight-name">Something is on!</div>
+    <div class="fight-row"><span>LINE TENSION</span>
+      <div class="meter-track tension"><div class="tension-safe"></div><div id="tension-fill"></div></div>
+      <span id="tension-word">steady</span></div>
+    <div class="fight-row"><span>FISH STAMINA</span>
+      <div class="meter-track"><div id="stamina-fill"></div></div>
+      <span id="distance-word">18 m out</span></div>
+    <div class="fight-hint">Hold SPACE / mouse to reel · release when it surges · ← → lean against its run</div>
+  </section>
+
+  <section id="toast" class="hidden"></section>
+
+  <section id="catch-card" class="panel hidden">
+    <div class="panel-kicker">LANDED!</div>
+    <canvas id="catch-art" width="360" height="170"></canvas>
+    <h2 id="catch-name">Silver Dace</h2>
+    <p id="catch-meta">0.8 kg · 31 cm · worth ◉ 9</p>
+    <p id="catch-note" class="note"></p>
+    <div class="panel-actions">
+      <button id="btn-keep">Keep in creel</button>
+      <button id="btn-release" class="ghost">Release (+quest goodwill)</button>
+    </div>
+  </section>
+
+  <section id="log-panel" class="panel wide hidden">
+    <div class="panel-kicker">CATCH LOG — WHAT THE DAY WAS WORTH</div>
+    <div id="log-rows"></div>
+    <div id="log-total"></div>
+    <div class="panel-actions"><button id="btn-log-close">Back to the water</button></div>
+  </section>
+
+  <section id="shop-panel" class="panel wide hidden">
+    <div class="panel-kicker">MARA'S TACKLE CART — GEAR THAT CHANGES THE CAST</div>
+    <div id="shop-rows"></div>
+    <div class="panel-actions"><button id="btn-shop-close">Back to the water</button></div>
+  </section>
+
+  <section id="day-panel" class="panel hidden">
+    <div class="panel-kicker">DUSK — THE DAY'S LEDGER</div>
+    <div id="day-rows"></div>
+    <div class="panel-actions"><button id="btn-new-day">Sleep, fish tomorrow</button></div>
+  </section>
+
+  <footer id="controls">
+    <button data-act="cast" class="primary">🎣 Hold to cast (Space)</button>
+    <button data-spot="0">1 Reed Shelf</button>
+    <button data-spot="1">2 Sunken Chapel</button>
+    <button data-spot="2">3 Blackwater Deep</button>
+    <button data-act="log">L Catch log</button>
+    <button data-act="shop">B Tackle shop</button>
+    <button data-act="wait">T Wait an hour</button>
+    <span id="hint">Pick a spot and a time of day. Watch the bobber. Strike on the dip!</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
